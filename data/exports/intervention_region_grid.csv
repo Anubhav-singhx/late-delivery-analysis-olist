@@ -1,0 +1,4 @@
+target_pctile,states_affected,orders_affected,orders_avoided,simulated_overall_late_pct,relative_reduction_pct
+25,20,38622,2038,6.05,26.2
+50,13,22997,688,7.47,8.8
+75,7,18578,202,7.98,2.6

@@ -1,0 +1,22 @@
+# Raw Kaggle data (large, not committed — see data/raw/README.md for source)
+data/raw/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local env/credentials
+*.env

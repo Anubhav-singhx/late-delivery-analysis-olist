@@ -1,0 +1,11 @@
+segment_type,segment,n,late_rate_pct
+order_size,1 item,85605,8.37
+order_size,2 items,7261,6.72
+order_size,3 items,1294,6.26
+order_size,4+ items,921,6.3
+quarter,Q1,25519,12.64
+quarter,Q2,28002,5.05
+quarter,Q3,24026,5.87
+quarter,Q4,17534,9.94
+season,Rest of year,91087,7.69
+season,Black Friday window,3994,19.8

@@ -1,0 +1,9 @@
+,value
+total_orders,95081.0
+late_orders,7792.0
+sla_breach_pct,8.2
+avg_delivery_days,12.62
+avg_delay_days_late_only,9.56
+bad_review_pct,12.76
+bad_review_pct_late,52.97
+bad_review_pct_ontime,9.18
